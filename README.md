@@ -1,16 +1,82 @@
-# React + Vite
+# VORTEXTECH Week 4 - React API Integration
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Project Overview
 
-Currently, two official plugins are available:
+This project was developed as part of the **VORTEXTECH Web Development Internship – Week 4**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application is built using **React + Vite** and integrates with the **PokéAPI** to fetch and display live Pokémon data. It also uses **React Router** for navigation between the Pokémon list and detail pages.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the Oxlint configuration
+- React + Vite
+- React Router DOM
+- Live API Integration (PokéAPI)
+- Loading Indicator
+- Error Handling
+- Pokémon List Page
+- Pokémon Detail Page
+- Responsive UI
+- Clean CSS Design
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## Technologies Used
+
+- React
+- Vite
+- JavaScript
+- CSS
+- React Router DOM
+- PokéAPI
+
+---
+
+## API Used
+
+PokéAPI
+
+https://pokeapi.co/
+
+---
+
+## Live Demo
+
+https://vortextech-webdev-week4-psi.vercel.app
+
+---
+
+## GitHub Repository
+
+https://github.com/ridafatima-lab/vortextech-webdev-week4
+
+---
+
+## ▶️ How to Run the Project
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/ridafatima-lab/vortextech-webdev-week4.git
+```
+
+2. Install dependencies
+
+```bash
+npm install
+```
+
+3. Start the development server
+
+```bash
+npm run dev
+```
+
+---
+
+## Developed By
+
+**Rida Fatima**
+
+VORTEXTECH Web Development Internship – Week 4
